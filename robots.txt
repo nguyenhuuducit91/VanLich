@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tim-kiem
+
+Sitemap: https://vanlich.id.vn/sitemap-index.xml

@@ -1,0 +1,1133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Van Lich//Lich am//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ngày lễ Việt Nam – Vạn Lịch
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:le-nha-giao-viet-nam-20261120@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Ngày Nhà giáo Việt Nam
+DESCRIPTION:Ngày Nhà giáo Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+URL:https://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Nhà giáo Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ngay-van-hoa-viet-nam-20261124@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Ngày Văn hóa Việt Nam
+DESCRIPTION:Ngày Văn hóa Việt Nam. Phong tục và văn khấn: https:
+ //vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+URL:https://vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Văn hóa Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quan-doi-nhan-dan-20261222@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Ngày thành lập Quân đội Nhân dân Việt Nam
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam. Phong t
+ ục và văn khấn: https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+URL:https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giang-sinh-20261224@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Lễ Giáng sinh
+DESCRIPTION:Lễ Giáng sinh. Phong tục và văn khấn: https://vanlich.
+ id.vn/ngay-le/giang-sinh
+URL:https://vanlich.id.vn/ngay-le/giang-sinh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Giáng sinh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-duong-lich-20270101@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tết Dương lịch
+DESCRIPTION:Tết Dương lịch. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/tet-duong-lich
+URL:https://vanlich.id.vn/ngay-le/tet-duong-lich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Dương lịch
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ong-cong-ong-tao-20270130@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ông Công ông Táo
+DESCRIPTION:Ông Công ông Táo. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/ong-cong-ong-tao
+URL:https://vanlich.id.vn/ngay-le/ong-cong-ong-tao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ông Công ông Táo
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giao-thua-20270205@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Đêm Giao thừa
+DESCRIPTION:Đêm Giao thừa. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/giao-thua
+URL:https://vanlich.id.vn/ngay-le/giao-thua
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đêm Giao thừa
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-nguyen-dan-20270206@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tết Nguyên Đán
+DESCRIPTION:Tết Nguyên Đán. Phong tục và văn khấn: https://vanli
+ ch.id.vn/ngay-le/tet-nguyen-dan
+URL:https://vanlich.id.vn/ngay-le/tet-nguyen-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Nguyên Đán
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ram-thang-gieng-20270220@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Rằm tháng Giêng (Tết Nguyên tiêu)
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu). Phong tục và văn
+  khấn: https://vanlich.id.vn/ngay-le/ram-thang-gieng
+URL:https://vanlich.id.vn/ngay-le/ram-thang-gieng
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu)
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-phu-nu-20270308@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Quốc tế Phụ nữ
+DESCRIPTION:Quốc tế Phụ nữ. Phong tục và văn khấn: https://va
+ nlich.id.vn/ngay-le/quoc-te-phu-nu
+URL:https://vanlich.id.vn/ngay-le/quoc-te-phu-nu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc tế Phụ nữ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-han-thuc-20270409@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tết Hàn thực
+DESCRIPTION:Tết Hàn thực. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-han-thuc
+URL:https://vanlich.id.vn/ngay-le/tet-han-thuc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Hàn thực
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-gio-to-hung-vuong-20270416@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Giỗ Tổ Hùng Vương
+DESCRIPTION:Giỗ Tổ Hùng Vương. Phong tục và văn khấn: https://
+ vanlich.id.vn/ngay-le/gio-to-hung-vuong
+URL:https://vanlich.id.vn/ngay-le/gio-to-hung-vuong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giỗ Tổ Hùng Vương
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giai-phong-mien-nam-20270430@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Ngày Giải phóng miền Nam\, thống nhất đất nước
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước.
+  Phong tục và văn khấn: https://vanlich.id.vn/ngay-le/giai-phong-mie
+ n-nam
+URL:https://vanlich.id.vn/ngay-le/giai-phong-mien-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-lao-dong-20270501@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Ngày Quốc tế Lao động
+DESCRIPTION:Ngày Quốc tế Lao động. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+URL:https://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Lao động
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phat-dan-20270520@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Lễ Phật đản
+DESCRIPTION:Lễ Phật đản. Phong tục và văn khấn: https://vanlic
+ h.id.vn/ngay-le/phat-dan
+URL:https://vanlich.id.vn/ngay-le/phat-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Phật đản
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-thieu-nhi-20270601@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Ngày Quốc tế Thiếu nhi
+DESCRIPTION:Ngày Quốc tế Thiếu nhi. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+URL:https://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Thiếu nhi
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-doan-ngo-20270609@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Tết Đoan ngọ
+DESCRIPTION:Tết Đoan ngọ. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-doan-ngo
+URL:https://vanlich.id.vn/ngay-le/tet-doan-ngo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Đoan ngọ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-thuong-binh-liet-si-20270727@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Ngày Thương binh\, liệt sĩ
+DESCRIPTION:Ngày Thương binh\, liệt sĩ. Phong tục và văn khấn: 
+ https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+URL:https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Thương binh\, liệt sĩ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-vu-lan-20270816@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Lễ Vu Lan
+DESCRIPTION:Lễ Vu Lan. Phong tục và văn khấn: https://vanlich.id.vn
+ /ngay-le/vu-lan
+URL:https://vanlich.id.vn/ngay-le/vu-lan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Vu Lan
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-khanh-20270902@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Quốc khánh
+DESCRIPTION:Quốc khánh. Phong tục và văn khấn: https://vanlich.id.
+ vn/ngay-le/quoc-khanh
+URL:https://vanlich.id.vn/ngay-le/quoc-khanh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc khánh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-trung-thu-20270915@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Tết Trung thu
+DESCRIPTION:Tết Trung thu. Phong tục và văn khấn: https://vanlich.i
+ d.vn/ngay-le/tet-trung-thu
+URL:https://vanlich.id.vn/ngay-le/tet-trung-thu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Trung thu
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phu-nu-viet-nam-20271020@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Ngày Phụ nữ Việt Nam
+DESCRIPTION:Ngày Phụ nữ Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+URL:https://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Phụ nữ Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-nha-giao-viet-nam-20271120@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Ngày Nhà giáo Việt Nam
+DESCRIPTION:Ngày Nhà giáo Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+URL:https://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Nhà giáo Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ngay-van-hoa-viet-nam-20271124@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Ngày Văn hóa Việt Nam
+DESCRIPTION:Ngày Văn hóa Việt Nam. Phong tục và văn khấn: https:
+ //vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+URL:https://vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Văn hóa Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quan-doi-nhan-dan-20271222@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Ngày thành lập Quân đội Nhân dân Việt Nam
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam. Phong t
+ ục và văn khấn: https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+URL:https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giang-sinh-20271224@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Lễ Giáng sinh
+DESCRIPTION:Lễ Giáng sinh. Phong tục và văn khấn: https://vanlich.
+ id.vn/ngay-le/giang-sinh
+URL:https://vanlich.id.vn/ngay-le/giang-sinh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Giáng sinh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-duong-lich-20280101@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Tết Dương lịch
+DESCRIPTION:Tết Dương lịch. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/tet-duong-lich
+URL:https://vanlich.id.vn/ngay-le/tet-duong-lich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Dương lịch
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ong-cong-ong-tao-20280119@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Ông Công ông Táo
+DESCRIPTION:Ông Công ông Táo. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/ong-cong-ong-tao
+URL:https://vanlich.id.vn/ngay-le/ong-cong-ong-tao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ông Công ông Táo
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giao-thua-20280125@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Đêm Giao thừa
+DESCRIPTION:Đêm Giao thừa. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/giao-thua
+URL:https://vanlich.id.vn/ngay-le/giao-thua
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đêm Giao thừa
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-nguyen-dan-20280126@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Tết Nguyên Đán
+DESCRIPTION:Tết Nguyên Đán. Phong tục và văn khấn: https://vanli
+ ch.id.vn/ngay-le/tet-nguyen-dan
+URL:https://vanlich.id.vn/ngay-le/tet-nguyen-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Nguyên Đán
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ram-thang-gieng-20280209@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Rằm tháng Giêng (Tết Nguyên tiêu)
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu). Phong tục và văn
+  khấn: https://vanlich.id.vn/ngay-le/ram-thang-gieng
+URL:https://vanlich.id.vn/ngay-le/ram-thang-gieng
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu)
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-phu-nu-20280308@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Quốc tế Phụ nữ
+DESCRIPTION:Quốc tế Phụ nữ. Phong tục và văn khấn: https://va
+ nlich.id.vn/ngay-le/quoc-te-phu-nu
+URL:https://vanlich.id.vn/ngay-le/quoc-te-phu-nu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc tế Phụ nữ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-han-thuc-20280328@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Tết Hàn thực
+DESCRIPTION:Tết Hàn thực. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-han-thuc
+URL:https://vanlich.id.vn/ngay-le/tet-han-thuc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Hàn thực
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-gio-to-hung-vuong-20280404@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Giỗ Tổ Hùng Vương
+DESCRIPTION:Giỗ Tổ Hùng Vương. Phong tục và văn khấn: https://
+ vanlich.id.vn/ngay-le/gio-to-hung-vuong
+URL:https://vanlich.id.vn/ngay-le/gio-to-hung-vuong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giỗ Tổ Hùng Vương
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giai-phong-mien-nam-20280430@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Ngày Giải phóng miền Nam\, thống nhất đất nước
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước.
+  Phong tục và văn khấn: https://vanlich.id.vn/ngay-le/giai-phong-mie
+ n-nam
+URL:https://vanlich.id.vn/ngay-le/giai-phong-mien-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-lao-dong-20280501@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Ngày Quốc tế Lao động
+DESCRIPTION:Ngày Quốc tế Lao động. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+URL:https://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Lao động
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phat-dan-20280509@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:Lễ Phật đản
+DESCRIPTION:Lễ Phật đản. Phong tục và văn khấn: https://vanlic
+ h.id.vn/ngay-le/phat-dan
+URL:https://vanlich.id.vn/ngay-le/phat-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Phật đản
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-doan-ngo-20280528@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Tết Đoan ngọ
+DESCRIPTION:Tết Đoan ngọ. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-doan-ngo
+URL:https://vanlich.id.vn/ngay-le/tet-doan-ngo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Đoan ngọ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-thieu-nhi-20280601@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Ngày Quốc tế Thiếu nhi
+DESCRIPTION:Ngày Quốc tế Thiếu nhi. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+URL:https://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Thiếu nhi
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-thuong-binh-liet-si-20280727@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280727
+DTEND;VALUE=DATE:20280728
+SUMMARY:Ngày Thương binh\, liệt sĩ
+DESCRIPTION:Ngày Thương binh\, liệt sĩ. Phong tục và văn khấn: 
+ https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+URL:https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Thương binh\, liệt sĩ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-khanh-20280902@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280902
+DTEND;VALUE=DATE:20280903
+SUMMARY:Quốc khánh
+DESCRIPTION:Quốc khánh. Phong tục và văn khấn: https://vanlich.id.
+ vn/ngay-le/quoc-khanh
+URL:https://vanlich.id.vn/ngay-le/quoc-khanh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc khánh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-vu-lan-20280903@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Lễ Vu Lan
+DESCRIPTION:Lễ Vu Lan. Phong tục và văn khấn: https://vanlich.id.vn
+ /ngay-le/vu-lan
+URL:https://vanlich.id.vn/ngay-le/vu-lan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Vu Lan
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-trung-thu-20281003@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Tết Trung thu
+DESCRIPTION:Tết Trung thu. Phong tục và văn khấn: https://vanlich.i
+ d.vn/ngay-le/tet-trung-thu
+URL:https://vanlich.id.vn/ngay-le/tet-trung-thu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Trung thu
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phu-nu-viet-nam-20281020@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281021
+SUMMARY:Ngày Phụ nữ Việt Nam
+DESCRIPTION:Ngày Phụ nữ Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+URL:https://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Phụ nữ Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-nha-giao-viet-nam-20281120@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281121
+SUMMARY:Ngày Nhà giáo Việt Nam
+DESCRIPTION:Ngày Nhà giáo Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+URL:https://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Nhà giáo Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ngay-van-hoa-viet-nam-20281124@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+SUMMARY:Ngày Văn hóa Việt Nam
+DESCRIPTION:Ngày Văn hóa Việt Nam. Phong tục và văn khấn: https:
+ //vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+URL:https://vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Văn hóa Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quan-doi-nhan-dan-20281222@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281222
+DTEND;VALUE=DATE:20281223
+SUMMARY:Ngày thành lập Quân đội Nhân dân Việt Nam
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam. Phong t
+ ục và văn khấn: https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+URL:https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giang-sinh-20281224@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+SUMMARY:Lễ Giáng sinh
+DESCRIPTION:Lễ Giáng sinh. Phong tục và văn khấn: https://vanlich.
+ id.vn/ngay-le/giang-sinh
+URL:https://vanlich.id.vn/ngay-le/giang-sinh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Giáng sinh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-duong-lich-20290101@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Tết Dương lịch
+DESCRIPTION:Tết Dương lịch. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/tet-duong-lich
+URL:https://vanlich.id.vn/ngay-le/tet-duong-lich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Dương lịch
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ong-cong-ong-tao-20290206@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:Ông Công ông Táo
+DESCRIPTION:Ông Công ông Táo. Phong tục và văn khấn: https://vanl
+ ich.id.vn/ngay-le/ong-cong-ong-tao
+URL:https://vanlich.id.vn/ngay-le/ong-cong-ong-tao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ông Công ông Táo
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giao-thua-20290212@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:Đêm Giao thừa
+DESCRIPTION:Đêm Giao thừa. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/giao-thua
+URL:https://vanlich.id.vn/ngay-le/giao-thua
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Đêm Giao thừa
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-nguyen-dan-20290213@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Tết Nguyên Đán
+DESCRIPTION:Tết Nguyên Đán. Phong tục và văn khấn: https://vanli
+ ch.id.vn/ngay-le/tet-nguyen-dan
+URL:https://vanlich.id.vn/ngay-le/tet-nguyen-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Nguyên Đán
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ram-thang-gieng-20290227@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:Rằm tháng Giêng (Tết Nguyên tiêu)
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu). Phong tục và văn
+  khấn: https://vanlich.id.vn/ngay-le/ram-thang-gieng
+URL:https://vanlich.id.vn/ngay-le/ram-thang-gieng
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rằm tháng Giêng (Tết Nguyên tiêu)
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-phu-nu-20290308@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290308
+DTEND;VALUE=DATE:20290309
+SUMMARY:Quốc tế Phụ nữ
+DESCRIPTION:Quốc tế Phụ nữ. Phong tục và văn khấn: https://va
+ nlich.id.vn/ngay-le/quoc-te-phu-nu
+URL:https://vanlich.id.vn/ngay-le/quoc-te-phu-nu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc tế Phụ nữ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-han-thuc-20290416@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290417
+SUMMARY:Tết Hàn thực
+DESCRIPTION:Tết Hàn thực. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-han-thuc
+URL:https://vanlich.id.vn/ngay-le/tet-han-thuc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Hàn thực
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-gio-to-hung-vuong-20290423@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290423
+DTEND;VALUE=DATE:20290424
+SUMMARY:Giỗ Tổ Hùng Vương
+DESCRIPTION:Giỗ Tổ Hùng Vương. Phong tục và văn khấn: https://
+ vanlich.id.vn/ngay-le/gio-to-hung-vuong
+URL:https://vanlich.id.vn/ngay-le/gio-to-hung-vuong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Giỗ Tổ Hùng Vương
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giai-phong-mien-nam-20290430@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290430
+DTEND;VALUE=DATE:20290501
+SUMMARY:Ngày Giải phóng miền Nam\, thống nhất đất nước
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước.
+  Phong tục và văn khấn: https://vanlich.id.vn/ngay-le/giai-phong-mie
+ n-nam
+URL:https://vanlich.id.vn/ngay-le/giai-phong-mien-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Giải phóng miền Nam\, thống nhất đất nước
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-lao-dong-20290501@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Ngày Quốc tế Lao động
+DESCRIPTION:Ngày Quốc tế Lao động. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+URL:https://vanlich.id.vn/ngay-le/quoc-te-lao-dong
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Lao động
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phat-dan-20290527@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:Lễ Phật đản
+DESCRIPTION:Lễ Phật đản. Phong tục và văn khấn: https://vanlic
+ h.id.vn/ngay-le/phat-dan
+URL:https://vanlich.id.vn/ngay-le/phat-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Phật đản
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-te-thieu-nhi-20290601@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290601
+DTEND;VALUE=DATE:20290602
+SUMMARY:Ngày Quốc tế Thiếu nhi
+DESCRIPTION:Ngày Quốc tế Thiếu nhi. Phong tục và văn khấn: htt
+ ps://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+URL:https://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Quốc tế Thiếu nhi
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-doan-ngo-20290616@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290616
+DTEND;VALUE=DATE:20290617
+SUMMARY:Tết Đoan ngọ
+DESCRIPTION:Tết Đoan ngọ. Phong tục và văn khấn: https://vanlich
+ .id.vn/ngay-le/tet-doan-ngo
+URL:https://vanlich.id.vn/ngay-le/tet-doan-ngo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Đoan ngọ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-thuong-binh-liet-si-20290727@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290727
+DTEND;VALUE=DATE:20290728
+SUMMARY:Ngày Thương binh\, liệt sĩ
+DESCRIPTION:Ngày Thương binh\, liệt sĩ. Phong tục và văn khấn: 
+ https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+URL:https://vanlich.id.vn/ngay-le/thuong-binh-liet-si
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Thương binh\, liệt sĩ
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-vu-lan-20290824@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290824
+DTEND;VALUE=DATE:20290825
+SUMMARY:Lễ Vu Lan
+DESCRIPTION:Lễ Vu Lan. Phong tục và văn khấn: https://vanlich.id.vn
+ /ngay-le/vu-lan
+URL:https://vanlich.id.vn/ngay-le/vu-lan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Vu Lan
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quoc-khanh-20290902@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290902
+DTEND;VALUE=DATE:20290903
+SUMMARY:Quốc khánh
+DESCRIPTION:Quốc khánh. Phong tục và văn khấn: https://vanlich.id.
+ vn/ngay-le/quoc-khanh
+URL:https://vanlich.id.vn/ngay-le/quoc-khanh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quốc khánh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-tet-trung-thu-20290922@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:Tết Trung thu
+DESCRIPTION:Tết Trung thu. Phong tục và văn khấn: https://vanlich.i
+ d.vn/ngay-le/tet-trung-thu
+URL:https://vanlich.id.vn/ngay-le/tet-trung-thu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tết Trung thu
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-phu-nu-viet-nam-20291020@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20291020
+DTEND;VALUE=DATE:20291021
+SUMMARY:Ngày Phụ nữ Việt Nam
+DESCRIPTION:Ngày Phụ nữ Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+URL:https://vanlich.id.vn/ngay-le/phu-nu-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Phụ nữ Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-nha-giao-viet-nam-20291120@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20291120
+DTEND;VALUE=DATE:20291121
+SUMMARY:Ngày Nhà giáo Việt Nam
+DESCRIPTION:Ngày Nhà giáo Việt Nam. Phong tục và văn khấn: https
+ ://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+URL:https://vanlich.id.vn/ngay-le/nha-giao-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Nhà giáo Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-ngay-van-hoa-viet-nam-20291124@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20291124
+DTEND;VALUE=DATE:20291125
+SUMMARY:Ngày Văn hóa Việt Nam
+DESCRIPTION:Ngày Văn hóa Việt Nam. Phong tục và văn khấn: https:
+ //vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+URL:https://vanlich.id.vn/ngay-le/ngay-van-hoa-viet-nam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày Văn hóa Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-quan-doi-nhan-dan-20291222@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20291222
+DTEND;VALUE=DATE:20291223
+SUMMARY:Ngày thành lập Quân đội Nhân dân Việt Nam
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam. Phong t
+ ục và văn khấn: https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+URL:https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ngày thành lập Quân đội Nhân dân Việt Nam
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:le-giang-sinh-20291224@vanlich.id.vn
+DTSTAMP:20261219T154142Z
+DTSTART;VALUE=DATE:20291224
+DTEND;VALUE=DATE:20291225
+SUMMARY:Lễ Giáng sinh
+DESCRIPTION:Lễ Giáng sinh. Phong tục và văn khấn: https://vanlich.
+ id.vn/ngay-le/giang-sinh
+URL:https://vanlich.id.vn/ngay-le/giang-sinh
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lễ Giáng sinh
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

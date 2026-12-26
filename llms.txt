@@ -1,0 +1,195 @@
+# Vạn Lịch (vanlich.id.vn)
+
+> Tra cứu lịch âm dương, can chi, tiết khí, giờ hoàng đạo, ngày lễ Tết và kiến thức văn hóa phương Đông. Lịch âm Việt Nam theo giờ UTC+7.
+
+Lịch âm dương tính theo giờ Việt Nam (UTC+7), dải năm 1900–2100, thuật toán Hồ Ngọc Đức (dựa trên Jean Meeus).
+Đánh giá ngày tốt xấu theo quan niệm truyền thống, chỉ mang tính tham khảo; mọi quy tắc có nguồn tại
+https://vanlich.id.vn/phuong-phap-tinh.
+
+## Cách tra một ngày
+
+- Trang mỗi ngày: https://vanlich.id.vn/lich-van-nien/YYYY/MM/DD (ví dụ hôm nay: https://vanlich.id.vn/lich-van-nien/2026/12/26).
+  Trang có ngày âm lịch, can chi, tiết khí, giờ hoàng đạo, việc nên làm và nên kiêng, hướng xuất hành.
+- Lịch tháng: https://vanlich.id.vn/lich-van-nien/YYYY/MM · Lịch năm: https://vanlich.id.vn/lich-van-nien/YYYY
+- Tuổi và mệnh theo năm sinh: https://vanlich.id.vn/tuoi/YYYY
+- Xem ngày tốt theo việc trong tháng: https://vanlich.id.vn/xem-ngay-tot/<việc>/thang-M-YYYY (ví dụ https://vanlich.id.vn/xem-ngay-tot/cuoi-hoi/thang-1-2027)
+- Sao hạn theo năm: https://vanlich.id.vn/sao-han/YYYY · Tuổi xông đất: https://vanlich.id.vn/xong-dat/YYYY
+- Dữ liệu một ngày dạng JSON (cùng dải ngày với trang ngày): https://vanlich.id.vn/api/ngay/YYYY-MM-DD.json
+  Gồm ngày âm, can chi, tiết khí, trực, kết luận ngày, việc nên làm/kiêng, giờ hoàng đạo, hướng xuất hành.
+
+## Công cụ
+
+- [Lịch vạn niên](https://vanlich.id.vn/lich-van-nien)
+- [Xem ngày tốt](https://vanlich.id.vn/xem-ngay-tot)
+- [Văn khấn](https://vanlich.id.vn/van-khan)
+- [Phong thủy](https://vanlich.id.vn/phong-thuy)
+- [Tử vi](https://vanlich.id.vn/tu-vi)
+- [Kiến thức](https://vanlich.id.vn/kien-thuc)
+- [Đổi ngày âm dương](https://vanlich.id.vn/doi-ngay-am-duong)
+- [Giờ hoàng đạo](https://vanlich.id.vn/gio-hoang-dao)
+- [Mệnh theo năm sinh](https://vanlich.id.vn/phong-thuy/menh-theo-nam-sinh)
+- [Sự kiện & nhắc giỗ](https://vanlich.id.vn/su-kien)
+- [Thước Lỗ Ban](https://vanlich.id.vn/thuoc-lo-ban)
+- [Lập lá số tử vi](https://vanlich.id.vn/tu-vi/lap-la-so)
+- [Hỏi Vạn Lịch](https://vanlich.id.vn/hoi-van-lich)
+- [Hồ sơ gia đình](https://vanlich.id.vn/ho-so)
+- [Cài ứng dụng](https://vanlich.id.vn/cai-dat-ung-dung)
+- [Gắn lịch âm lên website](https://vanlich.id.vn/nhung-lich)
+
+## Vui Tết
+
+- [Xin xăm đầu năm](https://vanlich.id.vn/xin-xam): Cầu bình an, sức khỏe, tài lộc.
+- [Xin chữ đầu năm](https://vanlich.id.vn/xin-chu): Chữ thư pháp tặng người thân.
+- [Lì xì lời chúc](https://vanlich.id.vn/li-xi): Gửi bao lì xì có lời chúc Tết.
+
+## Ngày lễ
+
+- [Ngày Giải phóng miền Nam, thống nhất đất nước](https://vanlich.id.vn/ngay-le/giai-phong-mien-nam): Ngày 30/4, Giải phóng miền Nam, thống nhất đất nước: ý nghĩa lịch sử, cách kỷ niệm, quy định nghỉ lễ theo Bộ luật Lao động 2019 và lưu ý khi đi du lịch dịp lễ.
+- [Lễ Giáng sinh](https://vanlich.id.vn/ngay-le/giang-sinh): Lễ Giáng sinh 24–25/12: ý nghĩa với người Công giáo, không khí Noel ở các thành phố Việt Nam, gợi ý vui chơi tiết kiệm và lưu ý an toàn khi đi xem hang đá đêm 24/12.
+- [Đêm Giao thừa](https://vanlich.id.vn/ngay-le/giao-thua): Đêm Giao thừa: ý nghĩa thời khắc chuyển năm, cúng tất niên, cúng giao thừa trong nhà và ngoài trời, mâm cúng gợi ý ba miền cùng lưu ý phòng cháy, an toàn đêm 30 Tết.
+- [Giỗ Tổ Hùng Vương](https://vanlich.id.vn/ngay-le/gio-to-hung-vuong): Giỗ Tổ Hùng Vương 10/3 âm lịch: tín ngưỡng thờ cúng Hùng Vương, lễ hội Đền Hùng, mâm cúng bánh chưng bánh giầy, quy định nghỉ lễ theo Bộ luật Lao động 2019.
+- [Ngày Nhà giáo Việt Nam](https://vanlich.id.vn/ngay-le/nha-giao-viet-nam): Ngày Nhà giáo Việt Nam 20/11: nguồn gốc từ Hiến chương các nhà giáo, truyền thống tôn sư trọng đạo, cách tri ân thầy cô chân thành và lưu ý tránh quà cáp hình thức.
+- [Ông Công ông Táo](https://vanlich.id.vn/ngay-le/ong-cong-ong-tao): Ông Công ông Táo 23 tháng Chạp: tích Táo quân, tục tiễn Táo về trời bằng cá chép, mâm cúng gợi ý ba miền và lưu ý thả cá, hóa vàng an toàn, giữ gìn môi trường.
+- [Lễ Phật đản](https://vanlich.id.vn/ngay-le/phat-dan): Lễ Phật đản rằm tháng Tư âm lịch: ý nghĩa ngày Đức Phật đản sinh, các nghi lễ tắm Phật, rước kiệu, thả hoa đăng, mâm cúng chay gợi ý và lưu ý khi đi lễ, phóng sinh.
+- [Ngày Phụ nữ Việt Nam](https://vanlich.id.vn/ngay-le/phu-nu-viet-nam): Ngày Phụ nữ Việt Nam 20/10: kỷ niệm thành lập Hội Liên hiệp Phụ nữ Việt Nam năm 1930, ý nghĩa tôn vinh phụ nữ Việt và gợi ý chúc mừng giản dị, chân thành.
+- [Ngày thành lập Quân đội Nhân dân Việt Nam](https://vanlich.id.vn/ngay-le/quan-doi-nhan-dan): Ngày 22/12, thành lập Quân đội Nhân dân Việt Nam và Ngày hội Quốc phòng toàn dân: lịch sử Đội Việt Nam Tuyên truyền Giải phóng quân năm 1944 và các hoạt động tri ân.
+- [Quốc khánh](https://vanlich.id.vn/ngay-le/quoc-khanh): Quốc khánh 2/9: ý nghĩa ngày Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập năm 1945, cách kỷ niệm, quy định nghỉ 2 ngày theo Bộ luật Lao động 2019 và lưu ý dịp lễ.
+- [Ngày Quốc tế Lao động](https://vanlich.id.vn/ngay-le/quoc-te-lao-dong): Ngày Quốc tế Lao động 1/5: nguồn gốc từ phong trào đòi ngày làm 8 giờ, ý nghĩa với người lao động Việt Nam, quy định nghỉ lễ theo Bộ luật Lao động 2019.
+- [Quốc tế Phụ nữ](https://vanlich.id.vn/ngay-le/quoc-te-phu-nu): Ngày Quốc tế Phụ nữ 8/3: nguồn gốc từ phong trào đấu tranh vì quyền bình đẳng của phụ nữ, cách người Việt kỷ niệm và gợi ý quà tặng ý nghĩa, tiết kiệm.
+- [Ngày Quốc tế Thiếu nhi](https://vanlich.id.vn/ngay-le/quoc-te-thieu-nhi): Ngày Quốc tế Thiếu nhi 1/6: nguồn gốc, ý nghĩa bảo vệ quyền trẻ em, cách gia đình và nhà trường tổ chức vui chơi, cùng lưu ý phòng đuối nước, an toàn mùa hè.
+- [Rằm tháng Giêng (Tết Nguyên tiêu)](https://vanlich.id.vn/ngay-le/ram-thang-gieng): Rằm tháng Giêng (Tết Nguyên tiêu): ý nghĩa ngày rằm đầu năm, phong tục đi lễ chùa, mâm cúng gia tiên gợi ý và lưu ý an toàn khi đi lễ đông người.
+- [Tết Đoan ngọ](https://vanlich.id.vn/ngay-le/tet-doan-ngo): Tết Đoan ngọ 5/5 âm lịch (Tết diệt sâu bọ): nguồn gốc, tục ăn rượu nếp, hoa quả, hái lá thuốc, mâm cúng gợi ý ba miền và lưu ý cho trẻ nhỏ khi ăn rượu nếp.
+- [Tết Dương lịch](https://vanlich.id.vn/ngay-le/tet-duong-lich): Tết Dương lịch 1/1: nguồn gốc ngày đầu năm theo lịch Gregory, cách người Việt đón năm mới, quy định nghỉ lễ theo Bộ luật Lao động và lưu ý khi đi chơi đêm 31/12.
+- [Tết Hàn thực](https://vanlich.id.vn/ngay-le/tet-han-thuc): Tết Hàn thực 3/3 âm lịch: tích Giới Tử Thôi, tục làm bánh trôi, bánh chay cúng gia tiên, mâm cúng gợi ý và lưu ý an toàn khi luộc bánh cho trẻ nhỏ.
+- [Tết Nguyên Đán](https://vanlich.id.vn/ngay-le/tet-nguyen-dan): Tết Nguyên Đán: nguồn gốc, phong tục ba miền, mâm cúng ngày Tết, quy định nghỉ 5 ngày theo Bộ luật Lao động 2019 và lưu ý an toàn, tiết kiệm khi đón Tết.
+- [Tết Trung thu](https://vanlich.id.vn/ngay-le/tet-trung-thu): Tết Trung thu rằm tháng Tám: nguồn gốc ngày trông trăng, tục rước đèn, múa lân, phá cỗ, mâm cỗ gợi ý và lưu ý an toàn đèn nến, thực phẩm cho trẻ nhỏ.
+- [Lễ Vu Lan](https://vanlich.id.vn/ngay-le/vu-lan): Lễ Vu Lan rằm tháng Bảy: tích Mục Kiền Liên cứu mẹ, nghi thức bông hồng cài áo, tục cúng gia tiên và cúng chúng sinh, mâm cúng gợi ý và lưu ý an toàn, vệ sinh.
+
+## Văn khấn
+
+- [Văn khấn Bà Chúa Kho](https://vanlich.id.vn/van-khan/van-khan-ba-chua-kho): Văn khấn Bà Chúa Kho khi xin lộc đầu năm và lễ tạ cuối năm tại đền Bà Chúa Kho (Bắc Ninh), kèm cách sắm lễ, thứ tự các ban và lưu ý khi đi lễ.
+- [Văn khấn ban Công Đồng](https://vanlich.id.vn/van-khan/van-khan-ban-cong-dong): Văn khấn ban Công Đồng (Tam phủ Công Đồng, Tứ phủ Vạn linh) tại đền, phủ thờ Mẫu, kèm cách sắm lễ chay, lễ mặn đặt đúng ban và thứ tự dâng lễ, hạ lễ.
+- [Văn khấn lễ cải cát (sang cát)](https://vanlich.id.vn/van-khan/van-khan-cai-cat): Văn khấn lễ cải cát, sang cát khi bốc mộ, cải táng, gồm bài khấn Thổ thần nơi mộ cũ và bài khấn hương linh, kèm lễ vật, trình tự và lưu ý vệ sinh.
+- [Văn khấn cáo Long thần Thổ địa](https://vanlich.id.vn/van-khan/van-khan-cao-long-than-tho-dia): Văn khấn cáo Long thần, Thổ địa để thưa trình việc lớn trong nhà như cưới hỏi, đào giếng, làm cổng, đặt bàn thờ, kèm lễ vật và cách làm lễ.
+- [Văn khấn cầu an, cầu tài lộc ở ban Tam Bảo](https://vanlich.id.vn/van-khan/van-khan-cau-an-tam-bao): Văn khấn cầu an, cầu tài lộc tại ban Tam Bảo khi đi chùa đầu năm, kèm lễ chay nên sắm, thứ tự lễ các ban thường gặp và lưu ý khi lễ Phật.
+- [Văn khấn cầu tự (cầu con)](https://vanlich.id.vn/van-khan/van-khan-cau-tu): Văn khấn cầu tự cho vợ chồng hiếm muộn khi lễ ở chùa hoặc đền, phủ thờ Mẫu, kèm lễ vật, cách lễ, lời tạ khi có tin vui và lưu ý nên song song khám, điều trị hiếm muộn.
+- [Văn khấn lễ chung thất và tốt khốc](https://vanlich.id.vn/van-khan/van-khan-chung-that): Văn khấn lễ chung thất (49 ngày) và lễ tốt khốc (100 ngày) cho người mới mất, kèm lễ vật, cách tính ngày, trình tự cúng và các dị bản theo vùng miền.
+- [Văn khấn cúng chúng sinh rằm tháng Bảy](https://vanlich.id.vn/van-khan/van-khan-cung-chung-sinh): Văn khấn cúng chúng sinh (cô hồn) dịp rằm tháng Bảy, kèm lễ vật giản dị, thời gian cúng, các bước thực hiện và lưu ý an toàn, vệ sinh khi rải gạo muối, hóa vàng.
+- [Văn khấn cúng sao giải hạn đầu năm](https://vanlich.id.vn/van-khan/van-khan-cung-sao-giai-han): Văn khấn dâng sao giải hạn đầu năm làm giản dị tại nhà, kèm ngày cúng theo từng sao chiếu mệnh, lễ vật, các bước thực hiện và lưu ý không cần chi tiền dịch vụ.
+- [Văn khấn gia tiên khi cưới gả](https://vanlich.id.vn/van-khan/van-khan-cuoi-ga): Văn khấn gia tiên khi cưới gả, dùng cho nhà trai và nhà gái báo tổ tiên trước ngày cưới, lễ xin dâu, và lễ gia tiên khi rước dâu về nhà trai, kèm lễ vật và trình tự.
+- [Văn khấn lễ đàm tế (trừ phục)](https://vanlich.id.vn/van-khan/van-khan-dam-te): Văn khấn lễ đàm tế, lễ trừ phục mãn tang, báo cáo Thần linh và gia tiên việc hết tang chế, kèm lễ vật, trình tự và các cách tính thời điểm theo vùng miền.
+- [Văn khấn cúng đầy cữ cho bé](https://vanlich.id.vn/van-khan/van-khan-day-cu): Văn khấn cúng đầy cữ (cúng Mụ) khi bé mới sinh được ba ngày hoặc đầy cữ, tạ ơn Mười hai Bà Mụ và gia tiên, kèm lễ vật, cách cúng và lưu ý an toàn cho mẹ và bé.
+- [Văn khấn cúng đầy tháng cho bé](https://vanlich.id.vn/van-khan/van-khan-day-thang): Văn khấn cúng đầy tháng cho bé, tạ ơn Mười hai Bà Mụ, Đức Ông và gia tiên, kèm lễ vật thường dùng, thời gian cúng, các bước thực hiện và lưu ý an toàn cho trẻ sơ sinh.
+- [Văn khấn Địa Tạng Vương Bồ Tát](https://vanlich.id.vn/van-khan/van-khan-dia-tang): Văn khấn Địa Tạng Vương Bồ Tát tại ban Địa Tạng trong chùa, cầu an cho gia đình và cầu siêu cho hương linh người đã khuất, kèm lễ chay và trình tự lễ.
+- [Văn khấn Tết Đoan Ngọ](https://vanlich.id.vn/van-khan/van-khan-doan-ngo): Văn khấn Tết Đoan Ngọ mùng 5 tháng Năm âm lịch cúng Thần linh và gia tiên tại nhà, kèm lễ vật theo vùng miền, giờ cúng thường chọn và các bước thực hiện.
+- [Văn khấn động thổ xây sửa nhà](https://vanlich.id.vn/van-khan/van-khan-dong-tho): Văn khấn động thổ khi khởi công xây dựng hoặc sửa chữa nhà, xin phép Thần linh và Long mạch nơi đất thi công, kèm lễ vật và trình tự làm lễ.
+- [Văn khấn Đức Ông](https://vanlich.id.vn/van-khan/van-khan-duc-ong): Văn khấn Đức Ông (Đức Chúa Ông, Tu Đạt Tôn giả) tại ban Đức Ông trong chùa, kèm cách sắm lễ, vị trí ban thờ và thứ tự lễ trước khi vào chính điện.
+- [Văn khấn Đức Thánh Hiền](https://vanlich.id.vn/van-khan/van-khan-duc-thanh-hien): Văn khấn Đức Thánh Hiền (Tôn giả A Nan Đà) tại ban Đức Thánh Hiền trong chùa, cầu trí tuệ sáng suốt, học hành thuận lợi, kèm lễ chay và thứ tự lễ.
+- [Văn khấn Đức Thánh Trần](https://vanlich.id.vn/van-khan/van-khan-duc-thanh-tran): Văn khấn Đức Thánh Trần (Trần triều Hiển Thánh Nhân Vũ Hưng Đạo Đại Vương) tại đền Trần, đền Kiếp Bạc hay điện thờ, kèm lễ vật, trình tự và lưu ý.
+- [Văn khấn gia tiên lễ tân gia](https://vanlich.id.vn/van-khan/van-khan-gia-tien-tan-gia): Văn khấn gia tiên lễ tân gia, báo với tổ tiên việc con cháu đã an cư nơi nhà mới và mời gia tiên về chứng giám buổi mừng nhà, kèm lễ vật, cách khấn.
+- [Văn khấn cầu giải trừ bệnh tật](https://vanlich.id.vn/van-khan/van-khan-giai-tru-benh-tat): Văn khấn cầu cho người nhà đang ốm mau bình phục, dùng tại bàn thờ gia tiên hoặc ban Tam Bảo ở chùa, kèm lễ vật giản dị và lưu ý luôn ưu tiên khám chữa bệnh.
+- [Văn khấn giao thừa ngoài trời và trong nhà](https://vanlich.id.vn/van-khan/van-khan-giao-thua): Văn khấn giao thừa gồm lời khấn ngoài trời cúng quan Hành khiển năm cũ, năm mới và lời khấn trong nhà cúng gia tiên, kèm lễ vật và cách cúng.
+- [Văn khấn ngày giỗ](https://vanlich.id.vn/van-khan/van-khan-gio): Văn khấn ngày giỗ dùng cho giỗ đầu, giỗ hết và giỗ thường, cúng Thần linh và hương linh người đã khuất, kèm lễ vật, thời gian và trình tự cúng.
+- [Văn khấn Tết Hàn thực](https://vanlich.id.vn/van-khan/van-khan-han-thuc): Văn khấn Tết Hàn thực mùng 3 tháng Ba âm lịch, dâng bánh trôi bánh chay lên Thần linh và gia tiên, kèm lễ vật, thời gian cúng và các bước thực hiện.
+- [Văn khấn lễ hóa vàng tiễn gia tiên](https://vanlich.id.vn/van-khan/van-khan-hoa-vang): Văn khấn lễ hóa vàng mùng 3 hoặc mùng 4 Tết, tạ Thần linh và tiễn gia tiên sau những ngày Tết, kèm lễ vật, thời gian và lưu ý khi hóa vàng.
+- [Văn khấn lễ hồi hoàn địa mạch](https://vanlich.id.vn/van-khan/van-khan-hoi-hoan-dia-mach): Văn khấn lễ hồi hoàn địa mạch sau khi xây hoặc sửa nhà xong, tạ Long mạch, Thổ thần và xin cho địa mạch được trở lại yên ổn, kèm lễ vật và các bước.
+- [Văn khấn khai trương cửa hàng, công ty](https://vanlich.id.vn/van-khan/van-khan-khai-truong): Văn khấn khai trương cửa hàng, công ty, cầu Thần linh, Thần Tài – Thổ Địa chứng giám ngày mở cửa, kèm lễ vật thường dùng và trình tự làm lễ.
+- [Văn khấn lễ Chạp, tảo mộ cuối năm](https://vanlich.id.vn/van-khan/van-khan-le-chap-mo): Văn khấn lễ Chạp, tảo mộ cuối năm tháng Chạp, khấn Thổ thần nghĩa trang rồi khấn hương linh, mời ông bà về ăn Tết, kèm lễ vật, thời gian và lưu ý khi ra mộ.
+- [Văn khấn lễ Phật tại chùa](https://vanlich.id.vn/van-khan/van-khan-le-phat): Văn khấn lễ Phật tại chùa khi dâng hương ban Tam Bảo ngày rằm, mùng một, đầu năm, kèm lễ chay nên sắm, thứ tự lễ các ban và những điều cần tránh.
+- [Văn khấn Long mạch, Sơn thần, Thổ thần](https://vanlich.id.vn/van-khan/van-khan-long-mach-son-than): Văn khấn Long mạch, Sơn thần, Thổ thần trong lễ tạ đất, cầu cho đất đai nơi ở yên ổn, long mạch vững bền, kèm lễ vật, thời gian và lưu ý khi cúng.
+- [Văn khấn Thánh Mẫu Liễu Hạnh](https://vanlich.id.vn/van-khan/van-khan-mau-lieu-hanh): Văn khấn Thánh Mẫu Liễu Hạnh khi đi lễ Phủ Dầy, Phủ Tây Hồ, đền Sòng hay điện Mẫu, nhất là dịp tiệc Mẫu mùng 3 tháng Ba âm lịch, kèm lễ vật và lưu ý.
+- [Văn khấn Mẫu Thượng Ngàn](https://vanlich.id.vn/van-khan/van-khan-mau-thuong-ngan): Văn khấn Mẫu Thượng Ngàn (Lâm cung Thánh Mẫu, Bà Chúa Thượng Ngàn) khi lễ đền Bắc Lệ, Suối Mỡ, Đông Cuông hay ban Sơn Trang, kèm lễ vật và lưu ý.
+- [Văn khấn mùng 1 hằng tháng](https://vanlich.id.vn/van-khan/van-khan-mung-1): Văn khấn mùng 1 hằng tháng cúng Thần linh và gia tiên tại nhà, kèm gợi ý lễ vật, thời gian cúng và trình tự nghi thức theo nếp truyền thống.
+- [Văn khấn mùng 1 Tết Nguyên Đán](https://vanlich.id.vn/van-khan/van-khan-mung-1-tet): Văn khấn sáng mùng 1 Tết Nguyên Đán cúng Thần linh và gia tiên tại nhà, cầu năm mới bình an, kèm lễ vật, thời gian và trình tự cúng phổ biến.
+- [Văn khấn nhập trạch về nhà mới](https://vanlich.id.vn/van-khan/van-khan-nhap-trach): Văn khấn nhập trạch khi chuyển về nhà mới, xin phép Thần linh cai quản và mời gia tiên về nơi ở mới, kèm lễ vật, thời gian và các bước thực hiện.
+- [Văn khấn ông Công ông Táo ngày 23 tháng Chạp](https://vanlich.id.vn/van-khan/van-khan-ong-cong-ong-tao): Văn khấn ông Công ông Táo ngày 23 tháng Chạp tiễn Táo quân về trời, kèm lễ vật cá chép, mũ áo, thời gian cúng và lưu ý khi phóng sinh cá.
+- [Văn khấn Quan Thế Âm Bồ Tát](https://vanlich.id.vn/van-khan/van-khan-quan-the-am): Văn khấn Quan Thế Âm Bồ Tát (Phật Bà Quan Âm) đọc tại chùa hoặc tại nhà vào ngày vía 19/2, 19/6, 19/9 âm lịch, kèm lễ chay và trình tự dâng hương.
+- [Văn khấn ngày rằm hằng tháng](https://vanlich.id.vn/van-khan/van-khan-ram): Văn khấn ngày rằm (15 âm lịch) hằng tháng cúng Thần linh và gia tiên tại nhà, kèm lễ vật thường dùng, thời gian cúng và các bước thực hiện.
+- [Văn khấn rằm tháng Giêng](https://vanlich.id.vn/van-khan/van-khan-ram-thang-gieng): Văn khấn rằm tháng Giêng (Tết Nguyên tiêu, Thượng nguyên) cúng Thần linh và gia tiên tại nhà, kèm gợi ý lễ vật, thời gian và cách cúng.
+- [Văn khấn sửa nhà, chuyển nhà tạm](https://vanlich.id.vn/van-khan/van-khan-sua-nha): Văn khấn sửa nhà, chuyển nhà tạm trước khi sửa chữa lớn, xin phép Thần linh và thưa gia tiên cho tạm dời bát hương ra nơi ở tạm, kèm lễ vật, các bước.
+- [Văn khấn Tam tòa Thánh Mẫu](https://vanlich.id.vn/van-khan/van-khan-tam-toa-thanh-mau): Văn khấn Tam tòa Thánh Mẫu (Mẫu Thượng Thiên, Mẫu Thượng Ngàn, Mẫu Thoải) tại đền, phủ hoặc điện Mẫu trong chùa, kèm lễ vật, thứ tự lễ và lưu ý.
+- [Văn khấn lễ tân gia](https://vanlich.id.vn/van-khan/van-khan-tan-gia): Văn khấn lễ tân gia ăn mừng nhà mới, tạ Thần linh đã cho gia đình an cư và cầu bình an, kèm lễ vật, thời gian và cách làm lễ trước tiệc mừng.
+- [Văn khấn tất niên cuối năm](https://vanlich.id.vn/van-khan/van-khan-tat-nien): Văn khấn tất niên chiều 30 (hoặc 29) tháng Chạp, cúng Thần linh và mời gia tiên về ăn Tết cùng con cháu, kèm lễ vật và cách cúng phổ biến.
+- [Văn khấn khi thăm mộ](https://vanlich.id.vn/van-khan/van-khan-tham-mo): Văn khấn khi thăm mộ ông bà, cha mẹ vào ngày thường, xin phép Thần linh nơi nghĩa trang rồi khấn hương linh, kèm lễ vật gọn nhẹ và các lưu ý khi ra mộ.
+- [Văn khấn Thần linh mùng 1 Tết](https://vanlich.id.vn/van-khan/van-khan-than-linh-mung-1-tet): Văn khấn Thần linh sáng mùng 1 Tết Nguyên Đán, khấn Thổ công, Táo quân và chư vị Thần linh trong nhà trước khi cúng gia tiên, kèm lễ vật và trình tự cúng.
+- [Văn khấn Thần Tài – Thổ Địa](https://vanlich.id.vn/van-khan/van-khan-than-tai): Văn khấn Thần Tài, Thổ Địa dùng hằng ngày, ngày mùng 1, ngày rằm và ngày vía Thần Tài mùng 10 tháng Giêng, kèm lễ vật và cách cúng phổ biến.
+- [Văn khấn Thành hoàng ở đình, đền, miếu](https://vanlich.id.vn/van-khan/van-khan-thanh-hoang): Văn khấn Thành hoàng làng (Bản cảnh Thành hoàng) khi đi lễ đình, đền, miếu ngày rằm, mùng một, đầu năm hay hội làng, kèm lễ vật và trình tự dâng lễ.
+- [Văn khấn tiết Thanh minh](https://vanlich.id.vn/van-khan/van-khan-thanh-minh): Văn khấn tiết Thanh minh khi đi tảo mộ, gồm bài khấn Thần linh và gia tiên tại mộ, bài khấn gia tiên tại nhà, kèm lễ vật, trình tự và lưu ý khi ra nghĩa trang.
+- [Văn khấn Thổ công](https://vanlich.id.vn/van-khan/van-khan-tho-cong): Văn khấn Thổ công, vị thần coi giữ nhà cửa, dùng khi dọn về nhà mới, khởi công xây nhà hoặc mở cửa hàng, kèm lễ vật, thời gian và cách khấn.
+- [Văn khấn Thổ thần, Táo quân, Long mạch](https://vanlich.id.vn/van-khan/van-khan-tho-than-tao-quan): Văn khấn Thổ thần, Táo quân, Long mạch trong nhà để cầu an hoặc tạ ơn các vị thần đã che chở gia đình, kèm lễ vật, thời gian và trình tự khấn.
+- [Văn khấn cúng thôi nôi cho bé](https://vanlich.id.vn/van-khan/van-khan-thoi-noi): Văn khấn cúng thôi nôi khi bé tròn một tuổi, tạ ơn Mười hai Bà Mụ, Đức Ông và gia tiên, kèm lễ vật, thời gian, tục bốc đồ đoán nghề và lưu ý an toàn cho trẻ.
+- [Văn khấn lễ mừng thọ](https://vanlich.id.vn/van-khan/van-khan-thuong-tho): Văn khấn lễ mừng thọ ông bà, cha mẹ, con cháu thắp hương báo gia tiên trước khi chúc thọ, kèm lễ vật, thời điểm thường làm và trình tự lễ tại nhà.
+- [Văn khấn lễ tiên thường (cáo giỗ)](https://vanlich.id.vn/van-khan/van-khan-tien-thuong): Văn khấn lễ tiên thường (cáo giỗ) chiều hôm trước ngày giỗ, xin phép Thần linh và mời hương linh về dự giỗ, kèm lễ vật, thời gian và trình tự cúng.
+- [Văn khấn Tết Trung thu](https://vanlich.id.vn/van-khan/van-khan-trung-thu): Văn khấn Tết Trung thu rằm tháng Tám âm lịch, khấn Thần linh trước rồi khấn gia tiên tại nhà, kèm lễ vật như bánh nướng, bánh dẻo, hoa quả và trình tự cúng.
+- [Văn khấn rằm tháng Bảy, lễ Vu Lan](https://vanlich.id.vn/van-khan/van-khan-vu-lan): Văn khấn rằm tháng Bảy (lễ Vu Lan, xá tội vong nhân) cúng Thần linh và gia tiên tại nhà, kèm lễ vật, thời gian cúng và lưu ý khi cúng chúng sinh.
+
+## Kiến thức
+
+- [12 trực là gì? Ý nghĩa Kiến, Trừ, Mãn và việc nên làm mỗi ngày](https://vanlich.id.vn/kien-thuc/12-truc-trong-lich-van-nien): 12 trực là gì? Vạn Lịch giải nghĩa Kiến, Trừ, Mãn đến Khai, Bế, kèm bảng việc nên làm nên tránh và cách tính trực theo tháng tiết khí.
+- [24 tiết khí và nhịp mùa vụ của người Việt](https://vanlich.id.vn/kien-thuc/24-tiet-khi): 24 tiết khí là gì? Xem bảng ngày bắt đầu 24 tiết khí năm 2026, ý nghĩa từng tên gọi theo bốn mùa, cách tra tiết khí và nhịp mùa vụ của người Việt.
+- [Bao sái bàn thờ cuối năm: ngày giờ đẹp rút chân hương từ 23 đến 29 Chạp](https://vanlich.id.vn/kien-thuc/bao-sai-ban-tho-rut-chan-huong-cuoi-nam-2027): Bao sái bàn thờ cuối năm: so sánh ngày 30/01 đến 05/02/2027, giờ hoàng đạo, tuổi xung, cách rút chân hương. Ngày đẹp: 31/01, 01/02, 04/02, 05/02.
+- [Bát trạch là gì? Cung mệnh, Đông tứ mệnh, Tây tứ mệnh và 8 hướng](https://vanlich.id.vn/kien-thuc/bat-trach-la-gi): Bát trạch là gì? Vạn Lịch giải thích cung mệnh, Đông tứ mệnh, Tây tứ mệnh, cách tính và bảng 8 hướng tốt xấu theo quan niệm truyền thống.
+- [Sinh con năm Đinh Mùi 2027 hợp bố mẹ tuổi nào? Bảng tra 1987-1998](https://vanlich.id.vn/kien-thuc/bo-me-tuoi-nao-sinh-con-nam-dinh-mui-2027): Sinh con năm 2027 hợp tuổi bố mẹ nào? Bảng tra 1987-1998 có can chi, mệnh, tam hợp, tương sinh, tương khắc. Bé tuổi Mùi tính từ 06/02/2027. Chỉ để tham khảo.
+- [Cách đọc lá số tử vi cho người mới: bắt đầu từ đâu, giờ sinh quan trọng thế nào](https://vanlich.id.vn/kien-thuc/cach-doc-la-so-tu-vi): Hướng dẫn đọc lá số tử vi cho người mới: thông tin cần chuẩn bị, nhập ngày dương hay âm, sinh sau 23 giờ tính thế nào, thứ tự đọc và tam phương tứ chính.
+- [Cách đọc văn khấn đúng: thứ tự khấn, ghi ngày âm và lỗi hay gặp](https://vanlich.id.vn/kien-thuc/cach-doc-van-khan-dung-va-loi-hay-gap-khi-cung): Cách đọc văn khấn đúng: khấn to hay thầm, thứ tự khấn thần linh và gia tiên, cách ghi ngày âm, can chi, mẫu điền sẵn và các lỗi hay gặp.
+- [Cách xem hướng nhà bằng la bàn và những điều thực tế quan trọng hơn](https://vanlich.id.vn/kien-thuc/cach-xem-huong-nha): Hướng dẫn xác định hướng nhà bằng la bàn hoặc điện thoại, chia 8 hướng theo độ, sai số thường gặp, và vì sao ánh sáng, gió, nắng Tây quan trọng hơn hướng theo tuổi.
+- [Can chi là gì? Cách tính can chi năm, tháng, ngày, giờ](https://vanlich.id.vn/kien-thuc/can-chi-la-gi): Can chi là cách đánh số thời gian bằng 10 thiên can và 12 địa chi, lặp lại sau 60 lần. Hướng dẫn cách tính can chi năm, tháng, ngày, giờ kèm ví dụ dễ hiểu.
+- [Cúng giao thừa ở chung cư, cúng ông Táo, hóa vàng sao cho đúng và an toàn](https://vanlich.id.vn/kien-thuc/cung-le-tet-o-chung-cu): Cúng giao thừa ở chung cư đêm 05/02/2027, cúng ông Táo ngày 30/01/2027: cách đặt mâm ở ban công, trong nhà và hóa vàng an toàn, đúng nội quy.
+- [Cúng ông Công ông Táo ngày 23 tháng Chạp: nguồn gốc và phong tục](https://vanlich.id.vn/kien-thuc/cung-ong-cong-ong-tao): Cúng ông Công ông Táo ngày 23 tháng Chạp (30/01/2027): nguồn gốc, lễ vật, giờ cúng, trình tự từng bước và những điều hay nhầm khi tiễn Táo quân.
+- [Cúng rằm tháng Chạp 2027: ngày 14 hay 15, giờ nào đẹp, sắm lễ gì?](https://vanlich.id.vn/kien-thuc/cung-ram-thang-chap-2027): Cúng rằm tháng Chạp 2027 vào 22/01/2027 (15 âm) hoặc chiều 21/01. Xem giờ hoàng đạo, tuổi xung, mâm lễ gọn và thứ tự khấn rằm cuối năm.
+- [Rước ông Táo về ngày nào? Cách cúng đón Táo quân đêm giao thừa](https://vanlich.id.vn/kien-thuc/cung-ruoc-ong-tao-ve-ngay-nao): Rước ông Táo về ngày nào? Nhiều nhà đón vào đêm giao thừa, Tết 2027 là đêm 29 Chạp (05/02/2027). Xem lễ vật tối giản, lời khấn và cách làm.
+- [Cúng tạ đất cuối năm Bính Ngọ ngày nào đẹp? So sánh mùng 8 đến 17 Chạp](https://vanlich.id.vn/kien-thuc/cung-ta-dat-cuoi-nam-binh-ngo-ngay-nao-dep): Cúng tạ đất cuối năm Bính Ngọ ngày nào đẹp? So sánh mùng 8 đến 17 Chạp (15–24/01/2027), gợi ý ngày giờ hoàng đạo, lễ vật sắm lễ và trình tự cúng.
+- [Cúng tất niên 2027 ngày nào đẹp? Giờ tốt các ngày cuối năm Bính Ngọ](https://vanlich.id.vn/kien-thuc/cung-tat-nien-2027-ngay-nao-dep): Cúng tất niên 2027 ngày nào đẹp? Vạn Lịch so sánh 23 đến 29 Chạp, nêu 28 Chạp (04/02/2027), 29 Chạp (05/02/2027) là hoàng đạo, kèm giờ tốt và mâm cúng.
+- [Cúng tất niên công ty, cửa hàng: sắm lễ, người khấn và thứ tự cúng](https://vanlich.id.vn/kien-thuc/cung-tat-nien-cong-ty-cua-hang): Cúng tất niên công ty, cửa hàng: sắm lễ, người đứng khấn, thứ tự cúng, văn khấn mẫu và mốc Giao thừa Thứ Sáu 05/02/2027 (29 tháng Chạp).
+- [Đại hạn, tiểu hạn, lưu niên trong tử vi là gì? Cách xác định và cách hiểu](https://vanlich.id.vn/kien-thuc/dai-han-tieu-han-luu-nien): Giải thích đại hạn 10 năm, tiểu hạn từng năm và lưu niên trong Tử vi đẩu số: cách tính tuổi khởi hạn theo cục, chiều thuận nghịch, ví dụ năm Đinh Mùi 2027.
+- [Lau dọn bàn thờ Thần Tài cuối năm: thứ tự và những lỗi hay gặp](https://vanlich.id.vn/kien-thuc/don-ban-tho-than-tai-tho-dia-cuoi-nam): Lau dọn bàn thờ Thần Tài cuối năm: đồ cần sắm, lời khấn xin phép, cách tắm tượng, đặt lại vật phẩm và mốc ngày 05/02/2027 (29 tháng Chạp) để tham khảo.
+- [Đông chí và âm lịch: vì sao tháng 11 âm luôn chứa Đông chí](https://vanlich.id.vn/kien-thuc/dong-chi-va-am-lich): Đông chí là mốc neo của âm lịch Việt Nam: tháng 11 âm luôn chứa ngày Đông chí. Giải thích quy tắc này, trung khí, tháng nhuận và vì sao Tết luôn rơi từ 21/1 đến 20/2.
+- [Dựng cây nêu ngày Tết: dựng ngày nào, hạ ngày nào, ý nghĩa ra sao](https://vanlich.id.vn/kien-thuc/dung-cay-neu-ha-neu-ngay-tet): Cây nêu thường dựng ngày 23 tháng Chạp (30/01/2027), hạ mùng 7 tháng Giêng. Xem sự tích, ý nghĩa cây nêu và cách làm nêu nhỏ an toàn cho nhà phố.
+- [Gà cúng giao thừa: cách chọn, luộc đẹp và đặt đầu gà quay hướng nào](https://vanlich.id.vn/kien-thuc/ga-cung-giao-thua-chon-luoc-va-bay): Gà cúng giao thừa đặt đầu quay hướng nào? Cách chọn gà trống, buộc dáng, luộc hạn chế nứt da và bày mâm cho đêm 29 Tết, ngày 05/02/2027.
+- [Giờ hoàng đạo là gì? Cách tính theo chi ngày](https://vanlich.id.vn/kien-thuc/gio-hoang-dao-la-gi): Giờ hoàng đạo là 6 canh giờ ứng với 6 thần tốt trong 12 thần trực giờ. Cách tính giờ hoàng đạo theo chi ngày, kèm bảng tra nhanh cho cả 12 ngày Tý đến Hợi.
+- [Giờ xuất hành đầu năm Đinh Mùi 2027: hướng và giờ đẹp từ giao thừa đến mùng 3 Tết](https://vanlich.id.vn/kien-thuc/gio-xuat-hanh-dau-nam-dinh-mui-2027): Giờ xuất hành đầu năm 2027 Đinh Mùi: hướng Hỷ thần, Tài thần, Hạc thần và giờ đẹp từ đêm giao thừa 05/02 đến mùng 3 Tết 08/02/2027.
+- [Gói bánh chưng Tết 2027 ngày nào? Lịch từ 25 đến 29 tháng Chạp](https://vanlich.id.vn/kien-thuc/goi-banh-chung-ngay-nao-tet-dinh-mui): Gói bánh chưng Tết 2027 nên chọn 28 tháng Chạp (04/02/2027). Xem lịch từ 25 đến 29, giờ nhóm bếp, đồ cần sắm và cách bảo quản bánh.
+- [Hướng đặt bàn thờ theo tuổi: tra cung mệnh và cách đo bằng la bàn](https://vanlich.id.vn/kien-thuc/huong-dat-ban-tho-theo-cung-menh-gia-chu): Hướng bàn thờ theo cung mệnh: tra Đông hay Tây tứ mệnh, đo la bàn đúng, nhà không xoay được thì sao. Nên kê xong trước 23 tháng Chạp (30/01/2027).
+- [Hướng nhà hợp tuổi 1975–1986: bảng tra cung mệnh nam nữ theo năm sinh](https://vanlich.id.vn/kien-thuc/huong-nha-theo-cung-menh-sinh-1975-1986): Tra hướng nhà hợp tuổi 1975–1986 theo cung mệnh nam nữ, Đông tứ mệnh, Tây tứ mệnh và cách đo la bàn, để cả nhà bàn việc xây sửa sau Tết 06/02/2027.
+- [Kim Lâu, Hoang Ốc, Tam Tai là gì? Cách tính theo tuổi mụ](https://vanlich.id.vn/kien-thuc/kim-lau-hoang-oc-tam-tai): Cách tính tuổi Kim Lâu, Hoang Ốc, Tam Tai theo quan niệm dân gian khi cưới hỏi, làm nhà, kèm ví dụ năm 2027 và lời khuyên thực tế. Nội dung mang tính tham khảo.
+- [Lục thập hoa giáp: vòng can chi 60 năm và cách tra nhanh](https://vanlich.id.vn/kien-thuc/lich-can-chi-60-nam): Lục thập hoa giáp là vòng 60 tổ hợp can chi lặp lại mãi. Danh sách đủ 60 năm của chu kỳ 1984–2043, cách tra nhanh năm can chi và ý nghĩa của tuổi hoàn giáp.
+- [Lịch cúng Tết 2027 Đinh Mùi: từ ông Công ông Táo đến rằm tháng Giêng](https://vanlich.id.vn/kien-thuc/lich-cung-le-tu-ong-tao-den-ram-thang-gieng-2027): Lịch cúng Tết 2027 theo thứ tự: ông Táo 23 tháng Chạp (30/01/2027), giao thừa đêm 29 Chạp (05/02/2027), đến rằm tháng Giêng. Có bảng sắm lễ để in.
+- [Lịch nghỉ Tết Nguyên đán 2027 chính thức: công chức nghỉ 7 ngày, người lao động nghỉ thế nào?](https://vanlich.id.vn/kien-thuc/lich-nghi-tet-nguyen-dan-2027): Lịch nghỉ Tết Đinh Mùi 2027: công chức, viên chức nghỉ 7 ngày từ 04/02 đến hết 10/02/2027. Ba phương án cho doanh nghiệp, cách tính nghỉ bù, lịch Tết dương và 2/9.
+- [Màu áo Tết 2027 hợp mệnh theo năm sinh: bảng tra cho người từ 1965](https://vanlich.id.vn/kien-thuc/mau-ao-tet-2027-hop-menh-theo-nam-sinh): Chọn màu áo Tết 2027 hợp mệnh theo năm sinh: bảng tra Kim, Mộc, Thủy, Hỏa, Thổ và cách phối nhẹ nhàng cho mùng 1, Thứ Bảy 06/02/2027.
+- [Mũ ông Công ông Táo 2027: màu gì, mấy bộ, hóa lúc nào cho đúng?](https://vanlich.id.vn/kien-thuc/mu-ao-ong-cong-ong-tao-2027): Mũ ông Công ông Táo 2027 màu gì, sắm mấy chiếc, hóa lúc nào? Cách chọn màu, thứ tự đặt lễ và giờ tham khảo ngày 30/01/2027, tức 23 tháng Chạp.
+- [Năm tuổi là gì? Người tuổi Mùi hiểu đúng về năm Đinh Mùi 2027](https://vanlich.id.vn/kien-thuc/nam-tuoi-cua-nguoi-tuoi-mui-2027): Năm tuổi là gì? Cách tính tuổi mụ cho người tuổi Mùi sinh 1979, 1991 khi năm Đinh Mùi bắt đầu từ 06/02/2027, kèm cách hiểu bình tĩnh.
+- [Ngày cưới đẹp tháng Chạp 2026: so sánh từ mùng 1 đến mùng 10 trước Tết](https://vanlich.id.vn/kien-thuc/ngay-cuoi-hoi-dep-dau-thang-chap-binh-ngo): Ngày cưới đẹp tháng Chạp 2026: so sánh mùng 1 đến mùng 10 (08/01 đến 17/01/2027) về hoàng đạo, trực, giờ đón dâu, tuổi xung trước Tết.
+- [Ngày đẹp mua xe trước Tết 2027: chọn ngày nào từ 11 đến 20 tháng Chạp?](https://vanlich.id.vn/kien-thuc/ngay-dep-mua-xe-truoc-tet-dinh-mui): Ngày đẹp mua xe trước Tết 2027: so sánh 18/01 đến 27/01, gợi ý 19/01, 23/01, 24/01, giờ tốt nhận xe, hướng lăn bánh và tuổi xung cần lưu ý.
+- [Ngày tốt tháng 1 năm 2027: so sánh 10 ngày đầu năm, nên chọn ngày nào?](https://vanlich.id.vn/kien-thuc/ngay-tot-10-ngay-dau-nam-duong-lich-2027): Ngày đẹp đầu năm 2027: so sánh 10 ngày từ 1/1 đến 10/1, gợi ý ngày 6/1 và 8/1 cho xuất hành, ký kết, mở hàng, kèm giờ hoàng đạo và hướng tốt.
+- [Ngày tốt tháng 11 âm lịch 2026: so sánh từ rằm đến 24 tháng Một](https://vanlich.id.vn/kien-thuc/ngay-tot-cuoi-thang-11-am-lich-binh-ngo): Ngày tốt tháng 11 âm lịch 2026: ưu tiên 24/12, 25/12 và 28/12/2026. So sánh 10 ngày từ rằm đến 24, gợi ý ngày làm việc nhà, ký kết, xuất hành.
+- [Từ năm 2027, người lao động được nghỉ thêm ngày 27/7 hưởng nguyên lương: 13 ngày nghỉ lễ, Tết cả năm](https://vanlich.id.vn/kien-thuc/nghi-le-27-7-huong-nguyen-luong-tu-2027): Từ 2027, ngày 27/7 thành ngày nghỉ lễ hưởng nguyên lương. Luật sửa đổi Bộ luật Lao động hiệu lực 01/3/2027, cả năm có 13 ngày nghỉ lễ, Tết. Bảng lịch nghỉ 2027.
+- [Ngũ hành nạp âm: vì sao người sinh năm 1990 mệnh Thổ?](https://vanlich.id.vn/kien-thuc/ngu-hanh-nap-am): Ngũ hành nạp âm gán cho mỗi cặp năm can chi một hành. Vì sao Canh Ngọ 1990 là mệnh Thổ (Lộ Bàng Thổ) dù can Canh thuộc Kim, chi Ngọ thuộc Hỏa, kèm bảng tra.
+- [Nhị thập bát tú là gì? 28 chòm sao và ý nghĩa trong lịch vạn sự](https://vanlich.id.vn/kien-thuc/nhi-thap-bat-tu-la-gi): Nhị thập bát tú là 28 chòm sao dọc đường đi của Mặt Trăng, chia bốn phương Thanh Long, Huyền Vũ, Bạch Hổ, Chu Tước. Tên đủ 28 tú và cách chúng được dùng trong lịch vạn sự.
+- [Cúng ông Táo ở ba miền Bắc, Trung, Nam: giống và khác nhau thế nào](https://vanlich.id.vn/kien-thuc/ong-tao-ba-mien): Cùng là lễ tiễn Táo quân ngày 23 tháng Chạp, nhưng lễ vật, cách thả cá, bài vị ở miền Bắc, miền Trung, miền Nam có nhiều khác biệt. Tổng hợp để tham khảo.
+- [Phong tục Tết Nguyên Đán của người Việt](https://vanlich.id.vn/kien-thuc/phong-tuc-tet-nguyen-dan): Phong tục Tết Nguyên Đán của người Việt từ tảo mộ, gói bánh chưng, cúng giao thừa đến xông đất, mừng tuổi, chúc Tết. Kèm lịch Tết Đinh Mùi 2027 (mùng 1 là 06/02/2027).
+- [Quan Hành khiển năm Đinh Mùi 2027 là ai? Cách khấn lúc giao thừa](https://vanlich.id.vn/kien-thuc/quan-hanh-khien-nam-dinh-mui-2027): Quan Hành khiển năm Đinh Mùi 2027 thường được chép là Tống Vương. Xem bảng 12 vị, cách khấn đêm giao thừa 05/02/2027 và chỗ các bản ghi khác nhau.
+- [Rằm tháng Giêng (Tết Nguyên tiêu): ý nghĩa và phong tục](https://vanlich.id.vn/kien-thuc/ram-thang-gieng): Rằm tháng Giêng hay Tết Nguyên tiêu là ngày trăng tròn đầu tiên của năm âm lịch. Ý nghĩa, phong tục cúng lễ, đi chùa và ngày Rằm tháng Giêng 2027 (20/02/2027).
+- [Cúng giao thừa 2027: sắm lễ ngoài trời, trong nhà và thứ tự cúng](https://vanlich.id.vn/kien-thuc/sam-le-cung-giao-thua-ngoai-troi-va-trong-nha-2027): Cúng giao thừa 2027 vào đêm 05/02/2027 (29 tháng Chạp): sắm mâm cúng ngoài trời, trong nhà, cúng nơi nào trước và cách làm lễ ở chung cư.
+- [Sóc, vọng là gì? Vì sao có khi rằm mà trăng tròn ngày 16](https://vanlich.id.vn/kien-thuc/soc-vong-la-gi): Sóc, vọng là gì? Sóc là trăng mới (mùng 1), vọng là trăng tròn. Vạn Lịch giải thích vì sao có khi đến rằm mà trăng lại tròn vào ngày 16.
+- [Tam hợp là gì, lục xung là gì? Cách tra tuổi xung với ngày](https://vanlich.id.vn/kien-thuc/tam-hop-luc-hop-luc-xung-la-gi): Tam hợp là gì, lục xung là gì? Bảng lục hợp 12 con giáp, cách tra tuổi xung với ngày, ví dụ chọn người xông đất Tết 06/02/2027 và chọn ngày cưới.
+- [Ngày Tam nương là gì? Nguyệt kỵ, Dương công kỵ và cách tra ngày](https://vanlich.id.vn/kien-thuc/tam-nuong-nguyet-ky-duong-cong-ky-la-gi): Ngày Tam nương (mùng 3, 7, 13, 18, 22, 27), Nguyệt kỵ (mùng 5, 14, 23), Dương công kỵ: bảng tra, cách hiểu và ví dụ 22/12/2026, 24/12/2026.
+- [Tảo mộ cuối năm 2027 ngày nào đẹp? So sánh từ 20 đến 29 tháng Chạp](https://vanlich.id.vn/kien-thuc/tao-mo-cuoi-nam-2027-ngay-nao-dep): Tảo mộ cuối năm 2027 thuận nhất ngày 31/01 (24 tháng Chạp). So sánh 20 đến 29 tháng Chạp theo hoàng đạo, giờ tốt, tuổi xung, kèm lễ vật và cách khấn.
+- [Tết Đoan Ngọ mùng 5 tháng 5: vì sao gọi là Tết diệt sâu bọ](https://vanlich.id.vn/kien-thuc/tet-doan-ngo-diet-sau-bo): Tết Đoan Ngọ mùng 5 tháng 5 âm lịch, năm 2027 là ngày 09/06/2027. Nguồn gốc, ý nghĩa diệt sâu bọ, các món ăn và phong tục ba miền.
+- [Tết Thanh minh và tục tảo mộ: ngày nào, làm gì, lưu ý gì](https://vanlich.id.vn/kien-thuc/tet-thanh-minh-tao-mo): Tết Thanh minh không theo ngày âm cố định mà theo tiết khí, năm 2027 bắt đầu từ 05/04/2027. Ý nghĩa, tục tảo mộ, lễ vật và lưu ý an toàn khi đi tảo mộ.
+- [Tết Trung thu rằm tháng Tám: phong tục, mâm cỗ và ý nghĩa](https://vanlich.id.vn/kien-thuc/tet-trung-thu-phong-tuc): Tết Trung thu năm 2027 là ngày 15/09/2027. Nguồn gốc, phong tục trông trăng, rước đèn, phá cỗ, bánh trung thu và vì sao năm 2027 trăng tròn nhất vào sáng ngày 16.
+- [Thả cá chép cúng ông Táo đúng cách: mấy con, giờ nào, thả ở đâu](https://vanlich.id.vn/kien-thuc/tha-ca-chep-cung-ong-tao-dung-cach): Thả cá chép ông Táo: cúng 3 con hoặc 1 con, thả ở sông hồ sạch trước trưa 23 tháng Chạp (30/01/2027). Cách chọn cá, giữ cá và thả để cá sống.
+- [Tháng nhuận âm lịch được tính như thế nào?](https://vanlich.id.vn/kien-thuc/thang-nhuan-am-lich-tinh-nhu-the-nao): Tháng nhuận âm lịch là tháng đầu tiên không chứa trung khí trong năm có 13 tháng. Giải thích quy tắc, ví dụ năm 2023, 2025, 2028 và vì sao cần tháng nhuận.
+- [12 cung trên lá số tử vi: thứ tự, ý nghĩa từng cung và cung Thân](https://vanlich.id.vn/kien-thuc/tu-vi-12-cung): Lá số tử vi có 12 cung, an theo chiều nghịch từ cung Mệnh: Huynh Đệ, Phu Thê, Tử Tức… Ý nghĩa từng cung, cách an cung Mệnh, cung Thân. Nội dung tham khảo.
+- [14 chính tinh trong tử vi: tổng quan và các bộ sao Tử Phủ, Sát Phá Tham, Cơ Nguyệt Đồng Lương](https://vanlich.id.vn/kien-thuc/tu-vi-14-chinh-tinh): Tổng quan 14 chính tinh trong Tử vi đẩu số: vòng Tử Vi, vòng Thiên Phủ, các bộ Tử Phủ Vũ Tướng, Sát Phá Tham, Cơ Nguyệt Đồng Lương, Cự Nhật và độ sáng của sao.
+- [Sinh tháng 1 dương lịch tuổi gì? Tính theo mùng 1 Tết hay Lập Xuân](https://vanlich.id.vn/kien-thuc/tuoi-am-tinh-theo-mung-1-tet-hay-lap-xuan): Sinh tháng 1 dương lịch tuổi gì? Bé sinh tháng 1/2027 vẫn tuổi Bính Ngọ vì Tết đến ngày 06/02/2027. Xem cách tính theo Tết, Lập Xuân và tuổi mụ.
+- [Tuổi Đinh Mùi mệnh gì? Sinh năm 1967 và 2027 hợp màu nào, khác nhau ra sao](https://vanlich.id.vn/kien-thuc/tuoi-dinh-mui-1967-va-2027-menh-mau-hop): Tuổi Đinh Mùi 1967 và 2027 đều mệnh Thủy, nạp âm Thiên Hà Thủy. Xem màu hợp, cung mệnh nam nữ và mốc năm Đinh Mùi bắt đầu từ 06/02/2027.
+- [Vì sao gọi là tháng Chạp? Tháng Giêng, tháng Một là tháng nào?](https://vanlich.id.vn/kien-thuc/vi-sao-goi-la-thang-gieng-thang-chap): Tháng Chạp là tháng mấy dương? Đó là tháng 12 âm lịch, thường rơi vào khoảng tháng 1 dương. Giải nghĩa tên tháng Giêng, tháng Một và cách tra.
+- [Vì sao Tết Việt Nam có năm khác Tết Trung Quốc?](https://vanlich.id.vn/kien-thuc/vi-sao-tet-viet-nam-khac-tet-trung-quoc): Lịch âm Việt Nam tính theo múi giờ UTC+7, lịch Trung Quốc theo UTC+8. Khi điểm sóc rơi vào khoảng 23h–24h giờ Việt Nam, mùng 1 Tết ở hai nước lệch nhau.
+- [Lễ Vu Lan báo hiếu rằm tháng Bảy: nguồn gốc, ý nghĩa, cách cúng](https://vanlich.id.vn/kien-thuc/vu-lan-bao-hieu): Lễ Vu Lan rằm tháng Bảy năm 2027 là ngày 16/08/2027. Nguồn gốc từ tích Mục Kiền Liên, ý nghĩa báo hiếu, tục bông hồng cài áo và khác biệt với cúng cô hồn.
+- [Xem ngày tốt đúng cách: hoàng đạo, trực, ngày kỵ và cách Vạn Lịch chấm điểm](https://vanlich.id.vn/kien-thuc/xem-ngay-tot-dung-cach): Giải thích ngày hoàng đạo, hắc đạo, thập nhị trực, ngày Tam nương, Nguyệt kỵ, Dương công kỵ, tuổi xung và cách Vạn Lịch cộng trừ điểm để xếp loại ngày tốt.
+
+## Thông tin
+
+- [Giới thiệu](https://vanlich.id.vn/gioi-thieu)
+- [Phương pháp tính](https://vanlich.id.vn/phuong-phap-tinh)
+- [Miễn trừ trách nhiệm](https://vanlich.id.vn/mien-tru-trach-nhiem)

@@ -1,0 +1,1 @@
+var e=`/decor/trong-dong.svg#d`;export{e as t};
